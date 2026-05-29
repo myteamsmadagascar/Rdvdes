@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Diagnostic Investisseur | Mes Ateliers Madagascar</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--cyan:#00E5FF;
+--violet:#8B5CF6;
+--orange:#FF8A00;
+--dark:#050816;
+--card:rgba(255,255,255,.05);
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:
+radial-gradient(circle at top left,#00E5FF22,transparent 25%),
+radial-gradient(circle at top right,#8B5CF622,transparent 25%),
+radial-gradient(circle at bottom,#FF8A0022,transparent 25%),
+#050816;
+color:white;
+min-height:100vh;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:30px 20px;
+}
+
+.card{
+background:var(--card);
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,.08);
+border-radius:25px;
+padding:35px;
+box-shadow:0 0 40px rgba(0,229,255,.08);
+}
+
+.logo{
+text-align:center;
+margin-bottom:20px;
+}
+
+.logo img{
+max-width:220px;
+}
+
+h1{
+text-align:center;
+font-size:42px;
+margin-bottom:10px;
+}
+
+.slogan{
+text-align:center;
+font-size:18px;
+letter-spacing:4px;
+background:linear-gradient(90deg,var(--cyan),var(--violet),var(--orange));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+font-weight:700;
+margin-bottom:25px;
+}
+
+.intro{
+text-align:center;
+max-width:900px;
+margin:auto;
+line-height:1.8;
+color:#cbd5e1;
+}
+
+.progress{
+height:12px;
+background:#1e293b;
+border-radius:30px;
+overflow:hidden;
+margin:30px 0;
+}
+
+.progress-bar{
+height:100%;
+width:12%;
+background:linear-gradient(90deg,var(--cyan),var(--violet),var(--orange));
+}
+
+.step{
+margin-top:30px;
+padding:25px;
+background:rgba(255,255,255,.03);
+border-radius:20px;
+}
+
+.step h2{
+margin-bottom:20px;
+color:var(--cyan);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+input,
+select,
+textarea{
+width:100%;
+padding:14px;
+background:#0f172a;
+border:1px solid rgba(255,255,255,.08);
+border-radius:12px;
+color:white;
+}
+
+textarea{
+min-height:120px;
+}
+
+.check-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:10px;
+}
+
+.check-item{
+padding:15px;
+background:#0f172a;
+border-radius:12px;
+}
+
+.pricing{
+margin-top:30px;
+padding:25px;
+border-radius:20px;
+background:linear-gradient(
+135deg,
+rgba(0,229,255,.1),
+rgba(139,92,246,.1),
+rgba(255,138,0,.1)
+);
+text-align:center;
+}
+
+.total{
+font-size:42px;
+font-weight:800;
+margin-top:15px;
+background:linear-gradient(90deg,var(--cyan),var(--orange));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:18px;
+border:none;
+border-radius:14px;
+margin-top:15px;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+text-decoration:none;
+text-align:center;
+}
+
+.btn-pay{
+background:linear-gradient(
+90deg,
+var(--cyan),
+var(--violet),
+var(--orange)
+);
+color:white;
+}
+
+.btn-send{
+background:#16a34a;
+color:white;
+}
+
+.btn-home{
+background:#0f172a;
+color:white;
+}
+
+.footer{
+text-align:center;
+margin-top:30px;
+color:#94a3b8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="logo">
+<img src="logomes.png" alt="Mes Ateliers Madagascar">
+</div>
+
+<h1>🌍 Diagnostic Investisseur</h1>
+
+<div class="slogan">
+VISION • STRATÉGIE • IMPACT
+</div>
+
+<p class="intro">
+Investisseurs, expatriés, entrepreneurs et dirigeants :
+obtenez un diagnostic stratégique personnalisé pour développer vos projets à Madagascar.
+</p>
+
+<div class="progress">
+<div class="progress-bar"></div>
+</div>
+
+<form action="https://formsubmit.co/madagascarteletravail@gmail.com" method="POST">
+
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_subject" value="Nouvelle demande investisseur">
+<input type="hidden" name="_next" value="merci.html">
+
+<div class="step">
+
+<h2>👤 Informations personnelles</h2>
+
+<div class="grid">
+
+<input type="text" name="Nom" placeholder="Nom" required>
+
+<input type="text" name="Prénom" placeholder="Prénom" required>
+
+<input type="text" name="Nationalité" placeholder="Nationalité">
+
+<input type="text" name="Société" placeholder="Société">
+
+<input type="text" name="WhatsApp" placeholder="WhatsApp">
+
+<input type="email" name="Email" placeholder="Email">
+
+</div>
+
+</div>
+
+<div class="step">
+
+<h2>🏢 Secteur concerné</h2>
+
+<select name="Secteur">
+<option>Immobilier</option>
+<option>Offshore & BPO</option>
+<option>Hôtellerie</option>
+<option>Restauration</option>
+<option>Éducation</option>
+<option>Audiovisuel</option>
+<option>Numérique</option>
+<option>Commerce</option>
+<option>Autre</option>
+</select>
+
+</div>
+
+<div class="step">
+
+<h2>📋 Description du projet</h2>
+
+<textarea
+name="Projet"
+placeholder="Décrivez votre projet, vos objectifs et vos attentes...">
+</textarea>
+
+</div>
+
+<div class="pricing">
+
+<h2>Audit Investisseur</h2>
+
+<p>
+✔ Diagnostic stratégique<br>
+✔ Opportunités d'investissement<br>
+✔ Analyse des risques<br>
+✔ Recommandations personnalisées
+</p>
+
+<div class="total">
+50 €
+</div>
+
+<a
+class="btn btn-pay"
+href="https://buy.stripe.com/14A4gA3Oe5DecbG7NUawo01?locale=fr&__embed_source=buy_btn_1TUcFtLwve9FxvvUEygftFXq"
+target="_blank">
+
+💳 Payer mon audit
+
+</a>
+
+</div>
+
+<button type="submit" class="btn btn-send">
+📨 Envoyer ma demande
+</button>
+
+<a href="index.html" class="btn btn-home">
+🏠 Retour à l'accueil
+</a>
+
+</form>
+
+<div class="footer">
+Mes Ateliers Madagascar<br>
+Conseil • Accompagnement • Développement
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
